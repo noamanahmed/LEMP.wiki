@@ -25,3 +25,10 @@ create-site-svelte -u svelte1 -d your_site.com
 There are detailed instructions for each kind of site. 
 
 By default the server public key gets added to each user and the root/admin can access any site as there specific user.
+
+
+In case you decide to delete the site, you can do it using this shell scripts 
+
+```sh
+delete-site -u $username
+```

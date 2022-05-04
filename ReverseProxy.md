@@ -1,7 +1,7 @@
 
 ## Creating your Reverse Proxy App
 
-There are scenarios in which you need to expose a webserver running on localhost to internet securely.
+There are scenarios in which you need to expose a webui running on non standard ports on localhost to internet securely.
 
 The best way to expose it is using nginx reverse proxy.
 
@@ -11,7 +11,7 @@ We can setup the app using this flow.
 - We hanlde SSL termination and requests using nginx
 - The app listens to 127.0.0.1 with a specific port
 - Nginx reverse proxies requests to the app 
-- The app itself should manage restarting or booting on start
+- The app itself should manage restarting or booting on reboots,system crashes etc.
 
 
 ```sh
