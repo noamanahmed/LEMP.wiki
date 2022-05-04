@@ -7,9 +7,9 @@ Welcome to the LEMP wiki!
 - [[PHP|PHP.md]]
 - [[Node|Node.md]]
 - [[Python|Python.md]]
-- [[Utility Scripts|.md]]
+- [[Utility Scripts|UtilityScripts.md]]
 
 
 ## Bugs
 
-You can open an issues for bugs but there is already a seperate list for already know bugs
+You can open an issues for bugs but there is already a seperate list for already known [[Bugs|Bugs.md]]
