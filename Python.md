@@ -36,4 +36,5 @@ toggle-python -u $username -p $version
 
 - Postgres user and database creations
 - Postgres user and database deletion on delete-site
+- Celery Integration
 
