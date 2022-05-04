@@ -31,5 +31,5 @@ This will make the app public using this address https://$HOSTNAME:11020/
 
 ## Work In Progress
 
-- Complete module is in progress
+- Setup monitoring for reverse proxy app
 - Allow basic authentication
