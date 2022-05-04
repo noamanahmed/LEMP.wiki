@@ -11,6 +11,7 @@ Welcome to the LEMP wiki!
 - [[Utility Scripts|UtilityScripts]]
 - [[Backups|Backups]]
 - [[Caching|Cache]]
+- [[Email Server|EmailServer]]
 
 
 ## Bugs
