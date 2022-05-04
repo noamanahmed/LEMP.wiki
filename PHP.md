@@ -41,6 +41,8 @@ Password: random_password
 
 ```
 
+This script was initially for managing alot of wordpress sites on a single VPS. There are alot of handy scripts for WordPress. Please refer to [[Utility Scripts|UtilityScripts]] sections for scripts built on top of WP CLI
+
 ### Creating a Laravel site
 The laravel site will have a public folder in its www directory and nginx vhost correctly mapped.
 In future we will allow users to pass a --git flag to auto download repository in www folder to setup laravel project,composer install, php artisan key:generate , php artisan migrate fresh, npm install, npm run build

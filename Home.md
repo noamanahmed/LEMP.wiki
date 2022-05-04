@@ -8,6 +8,7 @@ Welcome to the LEMP wiki!
 - [[Node|Node]]
 - [[Python|Python]]
 - [[Utility Scripts|UtilityScripts]]
+- [[Backups|Backups]]
 
 
 ## Bugs
