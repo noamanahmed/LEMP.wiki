@@ -12,7 +12,12 @@ We are going to create an email server with the following tools/technologies
 - Clam AV
 - Spam Assasin
 
+## Default Credentials
+- Email admin@$HOSTNAME Password postfixadmin for postfix admin
+- Email postfixadmin@$HOSTNAME Password postfixadmin for roundcube email
 
+Note: 
+Please remove postfixadmin@$HOSTNAME virtual mailbox as it is created only to test email delivery and recieving.
 
 ## Work in Progress
 
