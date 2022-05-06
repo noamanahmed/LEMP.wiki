@@ -12,7 +12,7 @@ Its a MySQL Database GUI tool
 If you didn't select to install it in the initial setup you can install it by running this command
 
 ```sh
-run-installer -a phpmyadmin.sh -u default_site
+/opt/lemp/installers/phpmyadmin.sh -u default_site
 ```
 
 ## WebUI

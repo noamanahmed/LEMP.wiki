@@ -10,6 +10,6 @@ Meilisearch is a flexible and powerful user-focused search engine that can be ad
 If you didn't select to install it in the initial setup you can install it by running this command
 
 ```sh
-run-installer -a meilisearch
+/opt/lemp/installers/meilisearch.sh
 ```
 

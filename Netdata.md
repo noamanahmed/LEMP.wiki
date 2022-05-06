@@ -8,7 +8,7 @@ Netdata is an open source tool designed to collect real-time metrics, such as CP
 If you didn't select to install it in the initial setup you can install it by running this command
 
 ```sh
-run-installer -a netdata
+/opt/lemp/installers/netdata.sh
 ```
 
 ## WebUI

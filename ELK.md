@@ -8,7 +8,7 @@ Elastic Search, Logstash and Kibana(ELK) will be setup for you out of the box.
 If you didn't select to install it in the initial setup you can install it by running this command
 
 ```sh
-run-installer -a elk
+/opt/lemp/installers/elk.sh
 ```
 
 ## WebUI

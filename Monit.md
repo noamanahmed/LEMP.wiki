@@ -9,7 +9,7 @@ Monit is a small Open Source utility for managing and monitoring Unix systems. M
 If you didn't select to install it in the initial setup you can install it by running this command
 
 ```sh
-run-installer -a monit
+/opt/lemp/installers/monit.sh
 ```
 
 ## WebUI
