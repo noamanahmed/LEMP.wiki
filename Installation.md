@@ -30,7 +30,6 @@ rm /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 touch /opt/lemp/templates/ssh/.ssh/authorized_keys
 touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 ```
-When done with the configuration run the installer.The script will create a new sudo user.If the user already exists,it will add it to the sudo group. The password will be used for running commands with sudo.
 
 (Optional) I recommend first looking into all available options
 ```sh
@@ -111,6 +110,9 @@ LEMP Installer
 	--uptime_robot_key YOUR_MAIN_API_KEY 
 	Enter Uptime Robot Main API key to create/delete monitors
 ```
+
+When done reading with the flags to configure the installer.The script will create a new sudo user.If the user already exists,it will add it to the sudo group. The password will be used for running commands with sudo.
+
 ```sh
 /opt/lemp/install.sh -u noaman -h hostname.example.com -p myVerySecurePassword#!
 ```
