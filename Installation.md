@@ -30,13 +30,89 @@ rm /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 touch /opt/lemp/templates/ssh/.ssh/authorized_keys
 touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
 ```
-When done with the configuration run the installer.Change the default_site and example.com according to your settings.
+When done with the configuration run the installer.The script will create a new sudo user.If the user already exists,it will add it to the sudo group. The password will be used for running commands with sudo.
+
+(Optional) I recommend first looking into all available options
 ```sh
-/opt/lemp/install.sh -u default_site -h hostname.example.com
+sudo /opt/lemp/install.sh --help             
 ```
-Here is the full command if your are interested. I highly recommend using uptime robot
 ```sh
-/opt/lemp/install.sh -u default_site -h hostname.example.com --without_nginx --without_mysql --without_php --without_mongodb --without_nvm --without_proftpd --without_letsencrypt --without_redis --without_docker --without_composer --without_java --without_meilisearch --with_jenkins --without_jailkit --without_scripts --without_hostname_site --without_phpmyadmin --without_postgres --with_elk --with_kafka --with_rabbitmq --with_netdata --with_sentry --with_glitchtip --without_monit --without_kernel --with_mailhog --slack_notification_webhook https://hooks.slack.com/services/XXXXXXX/XXXXXX/XXXXXXXXXX --uptime_robot_key YOUR_MAIN_API_KEY              
+LEMP Installer
+	--without_security 
+	Disable Security Packages Installation and Configurations 
+	--without_python 
+	Disable Python Packages Installation and Configurations
+	--without_nginx 
+	Disable nginx Installation and Configurations
+	--without_mysql 
+	Disable mysql Installation and Configurations
+	--without_php 
+	Disable php Installation and Configurations
+	--with_mongodb 
+	Enable mongodb Installation and Configurations
+	--with_mongodb_express 
+	Enable MongoDB Express Installation and Configurations (Requires --with_mongodb flag)
+	--without_nvm 
+	Disable nvm Installation and Configurations
+	--without_proftpd 
+	Disable proftpd Installation and Configurations
+	--without_letsencrypt 
+	Disable letsencrypt Installation and Configurations
+	--without_redis 
+	Disable redis Installation and Configurations
+	--without_docker 
+	Disable docker Installation and Configurations
+	--without_composer 
+	Disable composer Installation and Configurations
+	--without_java 
+	Disable java Installation and Configurations
+	--without_meilisearch 
+	Disable meilisearch Installation and Configurations
+	--with_jenkins 
+	 Enable Jenkins Installation and Configurations
+	--without_jailkit 
+	Disable jailkit Installation and Configurations
+	--without_scripts 
+	Disable scripts Installation and Configurations
+	--without_supervisor 
+	Disable supervisor Installation and Configurations
+	--without_hostname_site 
+	Disable hostname_site Installation and Configurations
+	--without_phpmyadmin 
+	Disable phpmyadmin Installation and Configurations
+	--without_phppgadmin 
+	Disable phppgadmin Installation and Configurations
+	--with_postgres 
+	Enable Postgress Installation and Configurations 
+	--with_pgadmin 
+	Enable pgAdmin4 Installation and Configurations (Requires --with_postgres flag) 
+	--with_elk 
+	Enable  Installation and Configurations
+	--with_kafka 
+	 Enable  Installation and Configurations
+	--with_rabbitmq 
+	 Enable  Installation and Configurations
+	--with_netdata 
+	 Enable  Installation and Configurations
+	--with_glitchtip 
+	 Enable  Installation and Configurations
+	--without_monit 
+	Disable monit Installation and Configurations
+	--without_kernel 
+	Disable kernel Installation and Configurations
+	--with_mailhog 
+	 Enable  Installation and Configurations
+	--with_mailserver 
+	 Enable  Installation and Configurations
+	--with_zabbix 
+	 Enable  Installation and Configurations
+	--slack_notification_webhook https://hooks.slack.com/services/XXXXXXX/XXXXXX/XXXXXXXXXX 
+	Enter Slack Notification Webhook URL to receieve important notifications.
+	--uptime_robot_key YOUR_MAIN_API_KEY 
+	Enter Uptime Robot Main API key to create/delete monitors
+```
+```sh
+/opt/lemp/install.sh -u noaman -h hostname.example.com -p myVerySecurePassword#!
 ```
 
 Now exit out of screen using Ctr/Cmd A + D. The script would install silently in the background. It generally took a 60 minute installation time with a 1GB Virmach VPS 
