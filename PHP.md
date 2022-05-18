@@ -72,10 +72,4 @@ Password: random_password
 
 ```
 
-## Work In Progress
-
-- Creating a binary clean-wp-site to clean wordpress sites from basic malware
-- Setting up supervisor configuration for queue workers
-- Adding cron integeration for both laravel and wordpress. For laravel it's a must to properly run Laravel scheduler 
-
 

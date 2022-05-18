@@ -122,6 +122,6 @@ Now exit out of screen using Ctr/Cmd A + D. The script would install silently in
 
 ## Read Me before Quick Start!
 - Make sure the installer has completed to avoid any hiccups.
-- Update the current bash shell using source ~/.profile or exit/logout and login again. If you are logging in again,then make sure you are using the correct SSH port which is NOT 22 but would have been changed to 6000.
+- Update the current bash shell using source ~/.bashrc or exit/logout and login again. If you are logging in again,then make sure you are using the correct SSH port which is NOT 22 but would have been changed to 6000.
 - The installer outputs a log file location in /tmp path. Its best to review it and see if everything went well
 - All most all of the sites (PHP,Python,NodeJS etc) comes with a basic setup to make sure everyhing went well 
