@@ -12,7 +12,20 @@ You can detect the cache status using X-Cache header. If this header is not pres
 
 The helper script automatically clears nginx cache if you change versions, restore-backups etc
 
-## Work In Progess
-- Working on enable-cache and disable-cache utility scripts
-- Use RamDisk to store nginx cache in memory
-- Use Redis instead of Ram Disk (In future probably) 
+## Ramdisk
+
+We now support ramdisk cache for PHP,Node JS and Python backends.
+
+```sh
+enable-ramdisk -u $username
+```
+
+
+```sh
+disable-ramdisk -u $username
+```
+
+
+```sh
+ramdisk-status -u $username
+```
