@@ -10,27 +10,27 @@ Use Screen to install the LEMP Stack
 ```sh
 screen -S installer
 ```
+If you have not setup SSH key based authentication, then installer will not continue. 
+```sh
+sudo ssh-keygen
+```
+```sh
+touch /root/.ssh/authorized_keys
+```
+```sh
+echo $(cat /root/.ssh/id_rsa.pub) >> /root/.ssh/authorized_keys  
+```
+
+Please save the private key generated at this /root/.ssh/id_rsa path somewhere safe otherwise you will loose access to your VPS as we will be disabling password based authentication.
+
 Clone the repo at the specified path (The path is important!)
 ```sh
 sudo git clone https://github.com/noamanahmed/lemp /opt/lemp
 ```
-Edit the install.sh script.
+(Optional) Open install.sh script if you want to know what is going to happe.
 ```sh
 nano /opt/lemp/install.sh
 ```
-Add your public key here. This step is must as in future you might loose access to your VM if you are accessing it using password based authentication as I will be soon disabling it and root login by default.
-```sh
-nano /opt/lemp/templates/ssh/.ssh/authorized_keys
-nano /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
-```
-If you don't want to add your public key then you MUST remove my public key as it is currently in this repo. Its better to empty the files using this command
-```sh
-rm /opt/lemp/templates/ssh/.ssh/authorized_keys
-rm /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
-touch /opt/lemp/templates/ssh/.ssh/authorized_keys
-touch /opt/lemp/templates/jailed_ssh/.ssh/authorized_keys
-```
-
 (Optional) I recommend first looking into all available options
 ```sh
 sudo /opt/lemp/install.sh --help             
